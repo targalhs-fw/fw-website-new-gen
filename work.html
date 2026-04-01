@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Work — Flywheel</title>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: #1B1B2F; color: #EFEFD0;
+      min-height: 100vh; padding: 120px 24px 80px;
+      display: flex; flex-direction: column; align-items: center;
+    }
+    
+    nav {
+      position: fixed; top: 0; left: 0; right: 0;
+      display: flex; gap: 8px; align-items: center; justify-content: center;
+      padding-top: 80px;
+      padding: 16px 24px;
+      background: rgba(27,27,47,0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid #1F4068;
+      z-index: 100;
+    }
+    nav a {
+      color: #EFEFD0; text-decoration: none;
+      font-size: 0.9rem; font-weight: 500;
+      padding: 6px 14px; border-radius: 20px;
+      transition: background 0.2s, color 0.2s;
+    }
+    nav a:hover, nav a.active {
+      background: #E43F5A; color: #1B1B2F;
+    }
+
+    .glow {
+      position: fixed; width: 700px; height: 700px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(245,166,35,0.08) 0%, transparent 70%);
+      top: 50%; left: 50%; transform: translate(-50%, -50%); pointer-events: none;
+    }
+    h1 {
+      font-size: 2.8rem; font-weight: 800; letter-spacing: -1px;
+      background: linear-gradient(135deg, #E43F5A, #F5A623);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text; margin-bottom: 12px; text-align: center;
+    }
+    .subtitle { color: #8899aa; margin-bottom: 64px; text-align: center; font-size: 1.1rem; max-width: 600px; line-height: 1.6; }
+    .section { width: 100%; max-width: 900px; margin-bottom: 64px; }
+    .section-header {
+      display: flex; align-items: center; gap: 14px;
+      margin-bottom: 28px; padding-bottom: 16px;
+      border-bottom: 1px solid #1F4068;
+    }
+    .section-header svg { width: 2rem; height: 2rem; stroke: #E43F5A; }
+    .section-header h2 { font-size: 1.6rem; font-weight: 700; }
+    .projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+    .project {
+      background: #162447; border: 1px solid #1F4068;
+      border-radius: 16px; padding: 24px;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .project:hover { transform: translateY(-4px); border-color: #F5A623; }
+    .tag {
+      display: inline-block; font-size: 0.75rem; font-weight: 600;
+      padding: 3px 10px; border-radius: 20px; margin-bottom: 12px;
+      background: rgba(228,63,90,0.15); color: #E43F5A;
+      border: 1px solid rgba(228,63,90,0.3);
+    }
+    .tag.nlp { background: rgba(245,166,35,0.15); color: #F5A623; border-color: rgba(245,166,35,0.3); }
+    .project h3 { font-size: 1rem; font-weight: 600; margin-bottom: 10px; }
+    .project p { font-size: 0.875rem; color: #8899aa; line-height: 1.6; }
+    .stats {
+      display: flex; gap: 16px; flex-wrap: wrap; justify-content: center;
+      margin-bottom: 64px;
+    }
+    .stat {
+      background: #162447; border: 1px solid #1F4068;
+      border-radius: 16px; padding: 24px 32px; text-align: center;
+      min-width: 160px;
+    }
+    .stat .num {
+      font-size: 2.4rem; font-weight: 800;
+      background: linear-gradient(135deg, #E43F5A, #F5A623);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .stat .label { font-size: 0.85rem; color: #8899aa; margin-top: 4px; }
+    footer { margin-top: 32px; font-size: 0.8rem; color: #334155; }
+  </style>
+</head>
+<body>
+  <div class="glow"></div>
+  <nav>
+    <a href="index.html">🌀 Flywheel</a>
+    <a href="work.html" class="active">🔬 Our Work</a>
+    <a href="contact.html">📬 Contact</a>
+    <a href="memes.html">😂 Memes</a>
+  </nav>
+
+  <h1>Our Research</h1>
+  <p class="subtitle">We push the boundaries of AI — building systems that see, understand, and communicate with the world.</p>
+
+  <div class="stats">
+    <div class="stat"><div class="num">12</div><div class="label">Published Papers</div></div>
+    <div class="stat"><div class="num">4</div><div class="label">Active Projects</div></div>
+    <div class="stat"><div class="num">98%</div><div class="label">Model Accuracy</div></div>
+    <div class="stat"><div class="num">3</div><div class="label">Open Source Repos</div></div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <i data-lucide="eye"></i>
+      <h2>Computer Vision</h2>
+    </div>
+    <div class="projects">
+      <div class="project">
+        <span class="tag">CV</span>
+        <h3>Real-Time Object Detection</h3>
+        <p>Sub-10ms inference pipeline for edge devices using custom-trained YOLO variants with quantization-aware training.</p>
+      </div>
+      <div class="project">
+        <span class="tag">CV</span>
+        <h3>Scene Understanding</h3>
+        <p>Semantic segmentation models that parse complex environments for autonomous navigation and robotics.</p>
+      </div>
+      <div class="project">
+        <span class="tag">CV</span>
+        <h3>Visual Anomaly Detection</h3>
+        <p>Unsupervised detection of defects and anomalies in industrial pipelines using contrastive learning.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <i data-lucide="message-square"></i>
+      <h2>Natural Language Processing</h2>
+    </div>
+    <div class="projects">
+      <div class="project">
+        <span class="tag nlp">NLP</span>
+        <h3>Domain-Adapted LLMs</h3>
+        <p>Fine-tuning large language models on specialized corpora for precision tasks in science, law, and medicine.</p>
+      </div>
+      <div class="project">
+        <span class="tag nlp">NLP</span>
+        <h3>Multilingual Embeddings</h3>
+        <p>Cross-lingual semantic search enabling zero-shot retrieval across 50+ languages without translation.</p>
+      </div>
+      <div class="project">
+        <span class="tag nlp">NLP</span>
+        <h3>Vision-Language Models</h3>
+        <p>Bridging CV and NLP — models that answer natural language questions about visual inputs in real time.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>© 2026 Flywheel. All rights reserved.</footer>
+  <script>lucide.createIcons();</script>
+</body>
+</html>
